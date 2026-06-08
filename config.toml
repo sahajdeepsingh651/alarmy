@@ -5,4 +5,4 @@ time = "2026-06-08 15:26"
 [[alarms]]
 title = "Recurring test"
 time = "2026-06-08 15:27"
-interval = 60
+frequency = 20
