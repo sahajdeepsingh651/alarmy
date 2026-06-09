@@ -4,8 +4,8 @@ After=graphical-session.target
 
 [Service]
 Type=simple
-ExecStart=/home/sahaj/Projects/alarmy/vevn/bin/python3 /home/sahaj/Projects/alarmy/main.py
-WorkingDirectory=/home/sahaj/Projects/alarmy
+ExecStart=/path/to/venv/bin/python3 /path/to/alarmy/main.py
+WorkingDirectory=/path/to/alarmy
 Restart=on-failure
 
 [Install]
