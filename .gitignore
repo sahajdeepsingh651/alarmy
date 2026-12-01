@@ -2,3 +2,21 @@ vevn/
 __pycache__/
 *.pyc
 alarmy.service
+
+# --- secrets / local state (audit 2026-12-01) ---
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+.aider*
+*.py[cod]
+venv/
+.venv/
+*.log
+*.local.toml
+warm-start.md
